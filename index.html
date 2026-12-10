@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal webpage of Xiewang Chuansu, an XJTLU student exploring networking and distributed computing.">
+  <title>Xiewang Chuansu | Personal Webpage</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Back to home">XC<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#coursework">Coursework</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> XJTLU · CSI205TC</p>
+        <h1>Hi, I'm<br><span>Xiewang Chuansu.</span></h1>
+        <p class="hero-description">Welcome to my personal webpage. I am interested in how computers communicate, cooperate, and build reliable distributed systems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#coursework">Explore my work</a>
+          <a class="button secondary" href="https://github.com/FireFly20001" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+        </div>
+      </div>
+      <aside class="profile-card" aria-label="Study interests">
+        <div class="avatar" aria-hidden="true">XC</div>
+        <p class="profile-label">Currently exploring</p>
+        <h2>Networks &amp;<br>Distributed Computing</h2>
+        <ul>
+          <li><span>01</span> Socket programming</li>
+          <li><span>02</span> Network analysis</li>
+          <li><span>03</span> Spark &amp; machine learning</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-heading">
+        <p class="section-number">01 / ABOUT</p>
+        <h2>Curious about the systems<br>behind every connection.</h2>
+      </div>
+      <div class="about-content">
+        <p>I created this website as part of the CSI205TC Networking and Distributed Computing coursework. It is a small space to introduce myself and record the topics I am learning.</p>
+        <p>I enjoy practical experiments that turn abstract concepts into observable results—from capturing network packets to building distributed data-processing applications.</p>
+        <div class="tags" aria-label="Interests">
+          <span>Python</span><span>Networking</span><span>Linux</span><span>Spark</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="coursework" class="section container">
+      <div class="section-heading">
+        <p class="section-number">02 / COURSEWORK</p>
+        <h2>Learning by building.</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <p class="card-number">01</p>
+          <h3>Socket Video Streaming</h3>
+          <p>Building TCP and UDP video-streaming applications in Python and comparing their transport behaviour.</p>
+          <div class="card-tags"><span>Python</span><span>TCP / UDP</span></div>
+        </article>
+        <article class="project-card featured">
+          <p class="card-number">02</p>
+          <h3>Personal Site &amp; Network Analysis</h3>
+          <p>Deploying this site with GitHub Pages and investigating DNS, latency, routes, and web protocols.</p>
+          <a href="https://github.com/FireFly20001/Xiewangchuansu_xjtlu" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        </article>
+        <article class="project-card">
+          <p class="card-number">03</p>
+          <h3>Distributed Data &amp; ML</h3>
+          <p>Exploring MapReduce, Hadoop, Spark, and a complete machine-learning workflow with Spark MLlib.</p>
+          <div class="card-tags"><span>MapReduce</span><span>Spark</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <p class="section-number">03 / CONTACT</p>
+      <h2>Find me on GitHub.</h2>
+      <p>Follow my repositories and learning journey.</p>
+      <a class="button primary" href="https://github.com/FireFly20001" target="_blank" rel="noopener noreferrer">@FireFly20001 ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> Xiewang Chuansu</p>
+    <p>Built for CSI205TC · Hosted with GitHub Pages</p>
+  </footer>
+</body>
+</html>
